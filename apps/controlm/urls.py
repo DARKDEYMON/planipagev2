@@ -24,5 +24,7 @@ urlpatterns = [
     path('controlpublicacionlist/<int:pk>/', login_required(ControlPublicacionListView.as_view()), name='controlpublicacion_list'),
     path('controlupdatepublicacion/<int:pk>/', login_required(ControlUpdatePublicacionView.as_view()), name='control_updateublicacion'),
     path('controlarchivosinline/<int:pk>/', login_required(control_archivo_form_inline_view), name='control_archivos_inline'),
-    path('controlcreatepublicacion/', login_required(ControlCreatePublicacionView.as_view()), name='control_create_publicacion')
+    path('controlcreatepublicacion/', login_required(ControlCreatePublicacionView.as_view()), name='control_create_publicacion'),
+
+    path('reportetipoxl/<int:pk>/', login_required(reporte_tipo), name='reporte_tipoxl'),
 ]
